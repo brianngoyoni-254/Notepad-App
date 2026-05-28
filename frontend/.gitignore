@@ -1,0 +1,63 @@
+
+# NODE / REACT
+
+node_modules/
+build/
+dist/
+.pnp/
+.pnp.js
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+frontend/.env*
+backend/.env
+
+
+# PYTHON / FLASK
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+*.sqlite3
+
+# virtual environment
+venv/
+env/
+ENV/
+
+# Flask instance folder
+instance/
+
+.flaskenv
+
+# logs
+*.log
+
+
+# SYSTEM FILES
+
+.DS_Store
+Thumbs.db
+
+
+# EDITOR FILES
+
+.vscode/
+.idea/
+
+
+# TESTING / COVERAGE
+
+coverage/
+.pytest_cache/
